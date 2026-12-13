@@ -1,0 +1,97 @@
+R=20. 値はチップの正答率. 前半 / 後半 は流した写真の前半と後半 (後半が育ったあと)
+
+## 照明: none
+  v2_single
+    始め=calib  更新=static  前半 0.994  後半 0.995
+    始め=calib  更新=self    前半 0.994  後半 0.993
+    始め=calib  更新=user    前半 0.995  後半 0.995
+    始め=calib  更新=window  前半 0.987  後半 0.990
+    始め=cold   更新=static  前半 0.987  後半 0.991
+    始め=cold   更新=self    前半 0.959  後半 0.951
+    始め=cold   更新=user    前半 0.987  後半 0.996
+    始め=cold   更新=window  前半 0.981  後半 0.990
+    始め=stale  更新=static  前半 0.990  後半 0.994
+    始め=stale  更新=self    前半 0.994  後半 0.997
+    始め=stale  更新=user    前半 0.993  後半 0.997
+    始め=stale  更新=window  前半 0.978  後半 0.990
+  v1_multi
+    始め=calib  更新=static  前半 0.967  後半 0.974
+    始め=calib  更新=self    前半 0.972  後半 0.984
+    始め=calib  更新=user    前半 0.982  後半 0.996
+    始め=calib  更新=window  前半 0.973  後半 0.988
+    始め=cold   更新=static  前半 0.995  後半 0.994
+    始め=cold   更新=self    前半 0.980  後半 0.991
+    始め=cold   更新=user    前半 0.987  後半 0.993
+    始め=cold   更新=window  前半 0.987  後半 0.988
+
+## 照明: flat
+  v2_single
+    始め=calib  更新=static  前半 0.978  後半 0.983
+    始め=calib  更新=self    前半 0.976  後半 0.977
+    始め=calib  更新=user    前半 0.979  後半 0.983
+    始め=calib  更新=window  前半 0.712  後半 0.714
+    始め=cold   更新=static  前半 0.469  後半 0.477
+    始め=cold   更新=self    前半 0.545  後半 0.557
+    始め=cold   更新=user    前半 0.770  後半 0.982
+    始め=cold   更新=window  前半 0.670  後半 0.691
+    始め=stale  更新=static  前半 0.384  後半 0.416
+    始め=stale  更新=self    前半 0.313  後半 0.329
+    始め=stale  更新=user    前半 0.598  後半 0.929
+    始め=stale  更新=window  前半 0.581  後半 0.714
+  v1_multi
+    始め=calib  更新=static  前半 0.916  後半 0.895
+    始め=calib  更新=self    前半 0.921  後半 0.911
+    始め=calib  更新=user    前半 0.955  後半 1.000
+    始め=calib  更新=window  前半 0.937  後半 0.972
+    始め=cold   更新=static  前半 0.339  後半 0.326
+    始め=cold   更新=self    前半 0.286  後半 0.312
+    始め=cold   更新=user    前半 0.729  後半 0.998
+    始め=cold   更新=window  前半 0.727  後半 0.973
+
+## 照明: mixed
+  v2_single
+    始め=calib  更新=static  前半 0.990  後半 0.991
+    始め=calib  更新=self    前半 0.990  後半 0.989
+    始め=calib  更新=user    前半 0.992  後半 0.993
+    始め=calib  更新=window  前半 0.963  後半 0.966
+    始め=cold   更新=static  前半 0.958  後半 0.960
+    始め=cold   更新=self    前半 0.946  後半 0.949
+    始め=cold   更新=user    前半 0.972  後半 0.995
+    始め=cold   更新=window  前半 0.956  後半 0.963
+    始め=stale  更新=static  前半 0.962  後半 0.969
+    始め=stale  更新=self    前半 0.971  後半 0.985
+    始め=stale  更新=user    前半 0.976  後半 0.991
+    始め=stale  更新=window  前半 0.945  後半 0.966
+  v1_multi
+    始め=calib  更新=static  前半 0.951  後半 0.957
+    始め=calib  更新=self    前半 0.961  後半 0.968
+    始め=calib  更新=user    前半 0.968  後半 0.991
+    始め=calib  更新=window  前半 0.963  後半 0.959
+    始め=cold   更新=static  前半 0.979  後半 0.972
+    始め=cold   更新=self    前半 0.947  後半 0.953
+    始め=cold   更新=user    前半 0.957  後半 0.984
+    始め=cold   更新=window  前半 0.955  後半 0.957
+
+## 照明: warm
+  v2_single
+    始め=calib  更新=static  前半 0.993  後半 0.995
+    始め=calib  更新=self    前半 0.993  後半 0.994
+    始め=calib  更新=user    前半 0.993  後半 0.994
+    始め=calib  更新=window  前半 0.989  後半 0.991
+    始め=cold   更新=static  前半 0.987  後半 0.990
+    始め=cold   更新=self    前半 0.972  後半 0.966
+    始め=cold   更新=user    前半 0.988  後半 0.994
+    始め=cold   更新=window  前半 0.985  後半 0.989
+    始め=stale  更新=static  前半 0.991  後半 0.996
+    始め=stale  更新=self    前半 0.993  後半 0.996
+    始め=stale  更新=user    前半 0.993  後半 0.996
+    始め=stale  更新=window  前半 0.976  後半 0.991
+  v1_multi
+    始め=calib  更新=static  前半 0.974  後半 0.981
+    始め=calib  更新=self    前半 0.976  後半 0.989
+    始め=calib  更新=user    前半 0.985  後半 0.996
+    始め=calib  更新=window  前半 0.984  後半 0.988
+    始め=cold   更新=static  前半 0.972  後半 0.970
+    始め=cold   更新=self    前半 0.963  後半 0.974
+    始め=cold   更新=user    前半 0.980  後半 0.993
+    始め=cold   更新=window  前半 0.980  後半 0.990
